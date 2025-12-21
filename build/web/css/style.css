@@ -1,49 +1,93 @@
-body {
-    background: #f0f5ff;
-    font-family: Arial, sans-serif;
+/* Modern Dark Theme */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-.container {
-    width: 450px;
-    margin: 40px auto;
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0d1117; /* Deep Black/Dark Grey */
+    color: #c9d1d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
     padding: 20px;
-    background: white;
-    border-radius: 10px;
-    box-shadow: 0 0 10px #aac;
+}
+
+.form-container {
+    background-color: #161b22; /* Darker card color */
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border: 1px solid #30363d;
 }
 
 h2 {
     text-align: center;
-    color: #334;
+    color: #58a6ff; /* Neon Blue Accent */
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.input-group {
+    margin-bottom: 20px;
 }
 
 label {
-    font-weight: bold;
     display: block;
-    margin-top: 15px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #8b949e;
 }
 
 input, textarea {
     width: 100%;
-    padding: 8px;
-    margin-top: 5px;
-    border-radius: 5px;
-    border: 1px solid #aaa;
+    padding: 12px;
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    color: #c9d1d9;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
 }
 
-button {
-    margin-top: 20px;
+input:focus, textarea:focus {
+    border-color: #58a6ff;
+    background-color: #161b22;
+}
+
+.submit-btn {
     width: 100%;
-    padding: 10px;
-    background: #446dff;
-    border: none;
+    padding: 14px;
+    background-color: #238636; /* Success Green */
     color: white;
+    border: none;
+    border-radius: 6px;
     font-size: 16px;
-    border-radius: 5px;
+    font-weight: 600;
     cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
 }
 
-button:hover {
-    background: #2e4ccc;
+.submit-btn:hover {
+    background-color: #2ea043;
 }
 
+.view-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #58a6ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.view-link:hover {
+    text-decoration: underline;
+}

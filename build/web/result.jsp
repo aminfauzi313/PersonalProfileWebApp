@@ -7,20 +7,23 @@
 </head>
 <body>
 
-<div class="container">
+<div class="result-container">
     <h2>Your Submitted Profile</h2>
 
-    <p><strong>Name:</strong> ${name}</p>
-    <p><strong>Student ID:</strong> ${studentID}</p>
-    <p><strong>Program:</strong> ${program}</p>
-    <p><strong>Email:</strong> ${email}</p>
-    <p><strong>Hobbies:</strong> ${hobbies}</p>
+    <div class="result-card">
+        <p><strong>Name:</strong> ${name}</p>
+        <p><strong>Student ID:</strong> ${studentID}</p>
+        <p><strong>Program:</strong> ${program}</p>
+        <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Hobbies:</strong> ${hobbies}</p>
 
-    <h3>Self Introduction</h3>
-    <p>${intro}</p>
+        <h3>Self Introduction</h3>
+        <p class="intro-box">${intro}</p>
+    </div>
 
-    <br>
-    <a href="index.html"><button>Back</button></a>
+    <a href="index.html">
+        <button class="back-btn">Back</button>
+    </a>
 </div>
 
 </body>
